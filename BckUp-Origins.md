@@ -11,6 +11,6 @@ The goal of the app is to try and stop police violence. Having a tool that can r
 
 ***
 ## Design Model
-(https://user-images.githubusercontent.com/88150023/129747499-43e00ba1-c284-4188-8bdd-7c2eb8615e82.png)
+![](https://user-images.githubusercontent.com/88150023/129747499-43e00ba1-c284-4188-8bdd-7c2eb8615e82.png)
 
 Logo Design 
