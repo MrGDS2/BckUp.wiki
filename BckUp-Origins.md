@@ -1,5 +1,5 @@
-> > > > > > > > > > > > > > > > > >> > > > > ># BckUp
-> > > > > > > > > > > > > > > > > > > > ### You’re always safer with backup!
+> > > > > > > > > > ># BckUp
+> > > > > >  ### You’re always safer with backup!
 ***
 ## Background
 BckUp is a mobile app developed by Mackenzie Heslin-Scott, a graduate student from Fordham University. A woman of color created the smart device accessible mobile app, the BckUp safety app, for everyone to use and feel safe when confronted by police. Ms. Heslin-Scott has had many close friends come face to face with law enforcement and saw a need to make an app that made others aware of the situation. Coming from a family of police officers, Ms. Heslin-Scott made this mobile app not out of contempt for law enforcement but out of a need to hold those in law enforcement accountable for their actions. The mobile app’s primary purpose is to allow users to feel safe and have a tool if necessary. The app is user-friendly, can be found in the Apple App Store and Google Play Store, and is easy to use.
