@@ -17,4 +17,5 @@ The goal of the app is to try and stop police violence. Having a tool that can r
 # Branding
 ### Logo
 ![](https://user-images.githubusercontent.com/88150023/129747798-f79842e1-ded1-4020-bea7-849f73e6e432.png)
-### Color scheme
+### Colors and Font Face
+![](https://user-images.githubusercontent.com/88150023/129750476-a47fa387-5a05-4ee3-98f9-5da074f9855c.jpg)
